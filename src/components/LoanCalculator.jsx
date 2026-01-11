@@ -15,14 +15,14 @@ const LoanCalculator = () => {
 
   // Promotional rates - can be customized
   const [promotionalRates, setPromotionalRates] = useState([
-    { id: 1, fromYear: 1, toYear: 1, rate: 5.2 },
-    { id: 2, fromYear: 2, toYear: 3, rate: 6.7 }
+    { id: 1, fromYear: 1, toYear: 1, rate: 5.2 }
+    // { id: 2, fromYear: 2, toYear: 3, rate: 6.7 }
   ]);
 
   // Early repayment penalty rates
   const [penaltyRates, setPenaltyRates] = useState([
-    { id: 1, beforeYear: 3, penaltyRate: 3 },
-    { id: 2, beforeYear: 5, penaltyRate: 1 }
+    { id: 1, beforeYear: 3, penaltyRate: 2 }
+    // { id: 2, beforeYear: 5, penaltyRate: 1 }
   ]);
 
   // Calculate loan schedule whenever inputs change
